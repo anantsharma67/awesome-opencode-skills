@@ -119,6 +119,7 @@ Each folder contains a standalone workflow skill.
 | `blender-rigging-animation` | Rigging and animation workflows in Blender |
 | `blender-hard-body-modeling` | Hard surface modeling systems |
 | `blender-geometry-nodes` | Procedural Geometry Nodes workflows |
+| `product-visual-approval` | Review a product visual against authorized reference images and approved copy |
 
 ---
 
